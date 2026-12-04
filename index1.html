@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#183b2b">
+  <meta name="description" content="ZenZone is a calm wellness space for students to breathe, stretch, reflect and reset.">
+  <title>ZenZone | Find Your Inner Nature</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.2.6/purify.min.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="#" class="logo">🌿 Zen<span>Zone</span></a>
+  <div class="nav-links">
+    <a href="#journey">Our Space</a>
+    <a href="#breathing">Breathe</a>
+    <a href="#movement">Movement</a>
+    <a href="#journal">Your Journal</a>
+  </div>
+  <a href="#journey" class="nav-button">Explore Nature ↗</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">✧ YOUR PERSONAL WELLNESS SANCTUARY ✧</p>
+    <h1>Find Your Peace.<br><span>Feel Alive.</span></h1>
+    <p class="hero-description">
+      Step away from the noise. Breathe with nature, nourish your mind
+      and rediscover the beauty of being present.
+    </p>
+    <div class="hero-buttons">
+      <a href="#journey" class="primary-button">Begin Your Journey →</a>
+      <a href="#breathing" class="secondary-button">Take a Deep Breath</a>
+    </div>
+  </div>
+  <div class="hero-bottom">
+    <span>01 — PAUSE</span>
+    <span>02 — BREATHE</span>
+    <span>03 — BLOOM</span>
+  </div>
+  <div class="scroll-note">SCROLL TO DISCOVER ↓</div>
+</header>
+
+<section class="intro" id="journey">
+  <p class="section-label">A LITTLE ESCAPE FOR YOUR SOUL</p>
+  <h2>Sometimes, all you need<br>is a moment <em>of stillness.</em></h2>
+  <p>
+    Life gets busy. Exams get stressful. Your mind deserves a beautiful
+    place to rest. ZenZone is your little corner of nature, designed
+    to help you slow down.
+  </p>
+  <div class="intro-decoration">✳</div>
+</section>
+
+<section class="journey-section">
+  <div class="section-heading">
+    <div>
+      <p class="section-label">EXPLORE YOUR WELLNESS</p>
+      <h2>Your journey to <em>balance.</em></h2>
+    </div>
+    <p>Small moments. Meaningful changes.</p>
+  </div>
+
+  <div class="journey-grid">
+    <a href="#breathing" class="journey-card">
+      <div class="journey-image breathe-image"></div>
+      <div class="journey-info">
+        <span>01 / MINDFULNESS</span>
+        <h3>Breathe & Let Go</h3>
+        <p>Find your rhythm and release the tension.</p>
+        <b>Explore breathing ↗</b>
+      </div>
+    </a>
+
+    <a href="#movement" class="journey-card">
+      <div class="journey-image movement-image"></div>
+      <div class="journey-info">
+        <span>02 / MOVEMENT</span>
+        <h3>Move With Nature</h3>
+        <p>Stretch, relax and reconnect with your body.</p>
+        <b>Explore movement ↗</b>
+      </div>
+    </a>
+
+    <a href="#meditation" class="journey-card">
+      <div class="journey-image meditation-image"></div>
+      <div class="journey-info">
+        <span>03 / INNER PEACE</span>
+        <h3>Find Your Stillness</h3>
+        <p>Give your thoughts a peaceful place to rest.</p>
+        <b>Explore meditation ↗</b>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="breathing-section" id="breathing">
+  <div class="breathing-image"></div>
+
+  <div class="breathing-content">
+    <p class="section-label">01 — BREATHE WITH THE EARTH</p>
+    <h2>Inhale calm.<br><em>Exhale stress.</em></h2>
+    <p>
+      Follow the gentle rhythm of the circle. Four simple steps
+      to bring your mind back to the present.
+    </p>
+
+    <div class="breathing-experience">
+      <div class="breath-orbit">
+        <div class="breath-circle" id="breathCircle">
+          <span id="breathWord">READY</span>
+        </div>
+      </div>
+
+      <h3 id="breathInstruction">Your peaceful moment awaits.</h3>
+      <p id="breathCountdown">4 · 4 · 4 · 4</p>
+
+      <button class="dark-button" id="breathStart">Start breathing</button>
+      <button class="outline-button" id="breathStop">Stop</button>
+    </div>
+  </div>
+</section>
+
+<section class="sos-section" id="sos">
+  <div class="sos-card">
+    <div>
+      <p class="section-label">WHEN LIFE FEELS TOO LOUD</p>
+      <h2>Need a little<br><em>breathing space?</em></h2>
+      <p>
+        This guided 2-minute 5-4-3-2-1 grounding practice
+        helps you gently reconnect with the present moment.
+      </p>
+    </div>
+
+    <div class="sos-action">
+      <div class="sos-time" id="sosTimer">02:00</div>
+      <p id="sosMessage" aria-live="polite">
+        When you're ready, begin with what you can see.
+      </p>
+      <div class="grounding-progress" id="groundingProgress">
+        Step 1 of 6 · Look around
+      </div>
+      <button class="dark-button" id="sosStart">Start grounding</button>
+      <button class="outline-dark-button" id="sosStop">Stop</button>
+    </div>
+  </div>
+</section>
+
+<section class="movement-section" id="movement">
+  <div class="section-heading">
+    <div>
+      <p class="section-label">02 — GENTLE MOVEMENT</p>
+      <h2>Let your body <em>bloom.</em></h2>
+    </div>
+    <p>Little stretches make a big difference.</p>
+  </div>
+
+  <div class="pose-grid">
+    <article class="pose-card">
+      <div class="pose-icon">🙆</div><span>01</span>
+      <h3>Neck Release</h3>
+      <p>Gently tilt your ear toward each shoulder without forcing the stretch.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🧘</div><span>02</span>
+      <h3>Seated Twist</h3>
+      <p>Sit tall and gently rotate your upper body to each side.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🙌</div><span>03</span>
+      <h3>Sky Stretch</h3>
+      <p>Reach your arms upward and open your shoulders.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🤲</div><span>04</span>
+      <h3>Wrist Relax</h3>
+      <p>Extend one arm and gently stretch the wrist and fingers.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🦵</div><span>05</span>
+      <h3>Leg Extension</h3>
+      <p>Extend one leg at a time and flex your foot comfortably.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🌸</div><span>06</span>
+      <h3>Forward Fold</h3>
+      <p>Hinge gently at the hips and let your upper body relax.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">🌿</div><span>07</span>
+      <h3>Shoulder Rolls</h3>
+      <p>Slowly roll both shoulders backward and then forward.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">👐</div><span>08</span>
+      <h3>Chest Opener</h3>
+      <p>Bring your hands behind you and gently open the front of your chest.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">👣</div><span>09</span>
+      <h3>Ankle Circles</h3>
+      <p>Lift each foot and make slow circles with your ankles.</p>
+    </article>
+    <article class="pose-card">
+      <div class="pose-icon">👀</div><span>10</span>
+      <h3>Eye Rest</h3>
+      <p>Look away from the screen toward a distant object for a short break.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sound-section" id="sounds">
+  <div class="sound-content">
+    <p class="section-label">03 — LISTEN TO NATURE</p>
+    <h2>Let nature<br><em>sing to you.</em></h2>
+    <p>Choose a gentle soundscape and adjust the volume to suit your moment.</p>
+
+    <div class="sound-controls">
+      <label for="soundChoice">CHOOSE A SOUND</label>
+      <select id="soundChoice">
+        <option value="rain">🌧 Gentle Rain</option>
+        <option value="forest">🐦 Forest Birds</option>
+        <option value="wind">🍃 Soft Wind</option>
+        <option value="white">🌊 White Noise</option>
+      </select>
+
+      <label for="volume">SOUND LEVEL</label>
+      <input type="range" id="volume" min="0" max="100" value="35">
+
+      <button class="dark-button" id="soundStart">Play nature sounds</button>
+      <button class="outline-button" id="soundStop">Stop</button>
+      <p id="soundStatus" aria-live="polite">Your nature escape is waiting.</p>
+    </div>
+  </div>
+
+  <div class="sound-visual">
+    <div class="sound-circle"><span>🌿</span></div>
+    <p>LISTEN · RELAX · RECONNECT</p>
+  </div>
+</section>
+
+<section class="meditation-section" id="meditation">
+  <div class="meditation-image"></div>
+
+  <div class="meditation-content">
+    <p class="section-label">04 — YOUR MOMENT OF SILENCE</p>
+    <h2>Be here.<br><em>Be now.</em></h2>
+    <p>Nothing to prove. Nothing to rush. Just you, your breath and this beautiful moment.</p>
+
+    <div class="meditation-box">
+      <label for="meditationDuration">SESSION LENGTH</label>
+      <select id="meditationDuration">
+        <option value="2">2 minutes</option>
+        <option value="5">5 minutes</option>
+        <option value="7">7 minutes</option>
+        <option value="10">10 minutes</option>
+      </select>
+
+      <div id="meditationTimer">02:00</div>
+      <p id="meditationMessage" aria-live="polite">Find a comfortable position.</p>
+      <button class="dark-button" id="meditationStart">Begin meditation</button>
+      <button class="outline-button" id="meditationStop">Stop</button>
+    </div>
+  </div>
+</section>
+
+<section class="journal-section" id="journal">
+  <div class="journal-intro">
+    <p class="section-label">05 — GROW THROUGH SELF-CARE</p>
+    <h2>How is your<br><em>heart today?</em></h2>
+    <p>Your feelings matter. Write freely. This is your safe little space.</p>
+  </div>
+
+  <div class="journal-form">
+    <label for="mood">Choose your mood</label>
+    <select id="mood">
+      <option>😊 Happy</option>
+      <option>😌 Peaceful</option>
+      <option>😐 Okay</option>
+      <option>😟 Stressed</option>
+      <option>😢 Sad</option>
+    </select>
+
+    <label for="stress">How stressed are you? (1–5)</label>
+    <input type="range" id="stress" min="1" max="5" value="3">
+    <p>Stress level: <strong id="stressValue">3</strong> / 5</p>
+
+    <label for="reflection">Your thoughts today (max 1000 characters)</label>
+    <textarea id="reflection" maxlength="1000" placeholder="Dear me, today I feel..."></textarea>
+    <p class="char-count"><span id="charCount">0</span>/1000</p>
+
+    <button class="dark-button" id="saveJournal">Save my thoughts ✿</button>
+    <p id="journalStatus" aria-live="polite"></p>
+  </div>
+
+  <div class="journal-history">
+    <h3>Your little growth diary</h3>
+    <div id="journalEntries"><p>Loading your entries...</p></div>
+  </div>
+</section>
+
+<section class="trends-section" id="trends">
+  <p class="section-label">YOUR WELLNESS AT A GLANCE</p>
+  <h2>Notice your <em>patterns.</em></h2>
+  <p>Average daily stress level over the last seven days.</p>
+  <div class="chart-wrap">
+    <canvas id="moodChart" role="img" aria-label="Chart showing average stress level over the last seven days"></canvas>
+  </div>
+</section>
+
+<section class="affirmation-section">
+  <div class="affirmation-symbol">✳</div>
+  <p class="section-label">A THOUGHT TO CARRY WITH YOU</p>
+  <h2 id="affirmationText">Just like nature, I am growing at my own pace.</h2>
+  <button class="dark-button" id="newAffirmation">A little more inspiration ↗</button>
+</section>
+
+<footer>
+  <h2>🌿 ZenZone</h2>
+  <p>A little space to breathe, grow and bloom.</p>
+  <div class="footer-line"></div>
+  <small>PAUSE · BREATHE · BLOOM</small>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
